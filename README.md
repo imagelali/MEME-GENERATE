@@ -1,1 +1,2 @@
-This code is the code described on FFC, which I will further develop.
+
+Ez a projekt az FCC alap mémgenerátora, melyet szeretnék továbbfejleszteni. Ez a projekt az FCC alap mémgenerátora, amit szeretnék tovább fejleszteni.
